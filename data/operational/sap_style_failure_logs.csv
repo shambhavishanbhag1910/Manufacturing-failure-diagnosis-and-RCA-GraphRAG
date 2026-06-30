@@ -1,0 +1,9 @@
+event_id,event_date,plant,line,station,asset_id,batch_number,material_group,supplier,shift,error_code,failure_mode,rejected_qty,downtime_minutes,qc_result
+1,2026-06-01,Pune Plant,Line 2,Housing Press Station,HP-201,B-7101,Housing,SUP-B,A,E-404,Hydraulic Pressure Overload,8,45,FAIL
+2,2026-06-02,Pune Plant,Line 1,Turbo Fitment Station,TFT-102,B-7710,Seal Kit,SUP-E,B,E-210,Air Pressure Low,6,30,FAIL
+3,2026-06-04,Pune Plant,Line 1,Turbo Fitment Station,TFT-102,B-7712,Seal Kit,SUP-E,C,E-210,Air Pressure Low,9,48,FAIL
+4,2026-06-05,Pune Plant,Line 1,Turbo Fitment Station,TFT-102,B-7713,Turbo Assembly,SUP-D,A,641-7,Turbo Actuator Position Fault,8,42,FAIL
+5,2026-06-06,Pune Plant,Line 1,Engine Test Station,ETS-103,B-7714,Turbo Assembly,SUP-D,B,P0299,Underboost Detected,6,35,FAIL
+6,2026-06-07,Pune Plant,Line 1,Turbo Fitment Station,TFT-102,B-7715,Seal Kit,SUP-E,A,E-210,Air Pressure Low,10,50,FAIL
+7,2026-06-08,Pune Plant,Line 3,Primer Booth,PSP-301,B-3201,Paint,SUP-C,A,E-330,Motor Overload,5,70,FAIL
+8,2026-06-09,Pune Plant,Line 4,Final Inspection,VIS-402,B-4401,Label,SUP-A,A,E-120,Vision Camera Fault,2,15,PASS

@@ -1,0 +1,27 @@
+# Hydraulic Press HP-201 Manual
+
+Asset: HP-201
+Line: Line 2
+Station: Housing Press Station
+Vendor: HydrauMax Systems
+Model: HM-4500
+
+Hydraulic Press HP-201 is used for transmission housing pressing. Stable pressure is required to avoid dimensional variation, housing cracks, and assembly rejection.
+
+Normal operating range:
+- Pressure: 145 to 155 bar
+- Maximum safe pressure: 170 bar
+- Oil temperature: 45 to 60 degree Celsius
+- Vibration limit: less than 5.5 mm/s
+
+Common symptoms:
+- Pressure drop during press cycle
+- Hydraulic pressure overload
+- Oil leakage near valve block
+- Slow return stroke
+- Excess vibration
+- Dimensional rejection
+
+Troubleshooting:
+If E-404 appears, check hydraulic pressure sensor, relief valve setting, oil contamination, valve block blockage, and hydraulic line blockage.
+If pressure drops repeatedly, inspect loose fluid valve, leaking hose, valve block seal, and pump output.

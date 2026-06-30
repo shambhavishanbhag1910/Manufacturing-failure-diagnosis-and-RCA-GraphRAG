@@ -1,0 +1,33 @@
+# Technician Logs and Shift Reports
+
+Log ID: TL-001
+Date: 2026-06-01
+Line: Line 2
+Asset: HP-201
+Error Code: E-404
+Technician Comment:
+Hydraulic pressure dropped during housing press cycle. Tightened the loose fluid valve on Line 2 to stop the pressure drop. Cleaned valve block area and checked pressure gauge.
+
+Log ID: TL-002
+Date: 2026-06-02
+Line: Line 1
+Asset: TFT-102
+Error Code: E-210
+Technician Comment:
+Air pressure fluctuation observed at turbo fitment station. Adjusted pneumatic regulator and cleaned sensor bracket. Seal seating depth found near upper tolerance. Recommended checking supplier seal lot SL-8821.
+
+Log ID: TL-003
+Date: 2026-06-04
+Line: Line 1
+Asset: TFT-102
+Error Code: E-210
+Technician Comment:
+Repeat air pressure dip observed during night shift. Torque cycle completed but seal seating confirmation was delayed. Operator reported resistance while fitting turbo seal. Recommended quality hold for batch B-7712.
+
+Log ID: TL-004
+Date: 2026-06-07
+Line: Line 1
+Asset: TFT-102
+Error Code: E-210
+Technician Comment:
+Turbo seal leakage found during engine test. Seal kit from supplier SUP-E showed hardness variation. Replaced seal and updated containment note. Recommended supplier quality review.

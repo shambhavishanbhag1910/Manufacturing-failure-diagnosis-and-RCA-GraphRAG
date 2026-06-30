@@ -1,0 +1,28 @@
+# Turbo Fitment SOP TFT-102
+
+Asset: TFT-102
+Line: Line 1
+Station: Turbo Fitment Station
+Vendor: AutoTooling Technologies
+Model: AT-TFT-900
+
+Turbo Fitment Tool TFT-102 is used for controlled turbocharger installation and seal seating on engine assembly. Correct torque sequence and seal seating are critical to avoid oil leakage, boost deviation, and repeat warranty claims.
+
+Critical parameters:
+- Torque range: 42 to 46 Nm
+- Seal seating depth: 2.8 to 3.2 mm
+- Fixture vibration limit: less than 4.8 mm/s
+- Air pressure range: 6.0 to 6.5 bar
+- Cycle time standard: 38 seconds
+
+Known quality risks:
+- Seal leakage due to incorrect seating
+- Low boost due to actuator linkage misalignment
+- Oil seepage after engine test
+- Repeated turbo removal and refit
+- Supplier lot variation in seal hardness
+
+Troubleshooting:
+If E-210 is observed, check air pressure and sensor alignment.
+If fault code 641-7 or boost control deviation is reported, verify turbo actuator movement and seal condition.
+If repeat leakage continues after corrective action, reopen the quality action and inspect supplier lot traceability.

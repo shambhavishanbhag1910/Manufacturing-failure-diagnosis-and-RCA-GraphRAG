@@ -1,0 +1,22 @@
+# Warranty Claims and Service Notes
+
+Claim ID: WC-9001
+Part: Turbocharger Assembly
+Failure Category: Oil Seal Leakage
+Fault Codes: 641-7, P0299
+Service Note:
+Customer reported low power and oil seepage around turbo area. Dealer technician observed boost control deviation and oil leakage near turbo seal. Turbo assembly was replaced. Suspected seal seating or seal material issue.
+
+Claim ID: WC-9003
+Part: Turbocharger Assembly
+Failure Category: Repeat Oil Leakage
+Fault Codes: 641-7, P2563
+Service Note:
+Repeat turbo oil leakage observed within short service interval. Previous corrective action was closed, but similar failure continued. Supplier seal lot SL-8821 should be reviewed.
+
+Claim ID: WC-9005
+Part: Turbocharger Assembly
+Failure Category: Underboost
+Fault Codes: P0299, 641-7
+Service Note:
+Underboost and low power complaint. Technician found turbo actuator movement slow and seal leakage signs. Production data shows abnormal torque delay on Turbo Fitment Tool TFT-102.

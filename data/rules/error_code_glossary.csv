@@ -1,0 +1,8 @@
+error_code,definition,system_area,severity,recommended_action
+E-210,Air Pressure Low,Pneumatic System,Medium,"Check pneumatic regulator, air leakage, pressure sensor, and sensor bracket alignment."
+641-7,Turbo Actuator Position Fault,Engine/Turbo System,High,"Check turbo actuator movement, linkage, seal condition, and boost control system."
+P0299,Underboost Detected,Engine/Turbo System,High,"Inspect boost leak, turbo seal leakage, VGT actuator, and intake air path."
+P2563,Turbocharger Boost Control Position Sensor Fault,Engine/Turbo System,High,"Check actuator position sensor, wiring, calibration, and turbo linkage."
+E-404,Hydraulic Pressure Overload,Hydraulic System,High,"Check pressure sensor, relief valve setting, oil contamination, valve block, and line blockage."
+E-330,Motor Overload,Robot Drive System,Medium,"Inspect cooling fan, motor load, dust accumulation, and drive overload setting."
+E-120,Vision Camera Fault,Inspection System,Low,"Clean camera lens, verify lighting, focus, and trigger signal."

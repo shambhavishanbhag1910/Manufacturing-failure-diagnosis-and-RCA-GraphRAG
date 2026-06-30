@@ -1,0 +1,16 @@
+source_entity,source_type,relationship,target_entity,target_type,evidence_source
+TFT-102,Asset,LOCATED_ON,Line 1,ProductionLine,turbo_fitment_sop_TFT102.txt
+TFT-102,Asset,HAS_ERROR_CODE,E-210,ErrorCode,turbo_fitment_sop_TFT102.txt
+TFT-102,Asset,HAS_ERROR_CODE,641-7,ErrorCode,turbo_fitment_sop_TFT102.txt
+E-210,ErrorCode,MEANS,Air Pressure Low,FailureMode,error_code_glossary.csv
+641-7,ErrorCode,MEANS,Turbo Actuator Position Fault,FailureMode,error_code_glossary.csv
+P0299,ErrorCode,MEANS,Underboost Detected,FailureMode,error_code_glossary.csv
+SUP-E,Supplier,SUPPLIES,Seal Kit,MaterialGroup,sap_style_failure_logs.csv
+Seal Kit,MaterialGroup,USED_IN,Turbocharger Assembly,Component,turbo_warranty_claims.txt
+Turbocharger Assembly,Component,HAS_FAILURE_MODE,Oil Seal Leakage,FailureMode,turbo_warranty_claims.txt
+Oil Seal Leakage,FailureMode,RELATED_TO,641-7,ErrorCode,turbo_warranty_claims.txt
+Oil Seal Leakage,FailureMode,RELATED_TO,P0299,ErrorCode,turbo_warranty_claims.txt
+Supplier lot SL-8821,SupplierLot,ASSOCIATED_WITH,Repeat Oil Leakage,FailureMode,shift_report_june_week1.txt
+HP-201,Asset,LOCATED_ON,Line 2,ProductionLine,hydraulic_press_manual_HP201.txt
+HP-201,Asset,HAS_ERROR_CODE,E-404,ErrorCode,hydraulic_press_manual_HP201.txt
+E-404,ErrorCode,MEANS,Hydraulic Pressure Overload,FailureMode,error_code_glossary.csv
