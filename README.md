@@ -1,6 +1,6 @@
 # Manufacturing Failure Diagnosis and Root Cause Analysis using GraphRAG
 
-GitHub-ready starter project for an end-to-end Manufacturing Failure Diagnosis and Root Cause Analysis system using Hybrid RAG and GraphRAG.
+An advanced, end-to-end enterprise intelligence engine that accelerates root-cause analysis (RCA) for engineering and maintenance teams. This platform moves beyond simple semantic search by combining **Classic Vector RAG**, **Knowledge Graph Traversal**, and **Deterministic Operational Rules Lookup** into a hybrid evidence fusion pipeline.
 
 ## What this project includes
 
@@ -37,7 +37,9 @@ Manuals + SOPs + Technician Logs + Warranty Notes + SAP Logs + Error Rules + Kno
 
 to generate grounded root-cause answers.
 
-## Architecture
+## System Architecture
+
+The pipeline unifies unstructured tribal knowledge with structured plant metrics to isolate complex industrial failure modes:
 
 ```text
 S3 / Local Document Folder
@@ -75,6 +77,22 @@ Run UI:
 streamlit run app.py
 ```
 
+
+### Core Pipeline Elements
+* **Vector Ingestion Layer:** Chunks and indexes local technician logs, warranty documentation, and standard operating procedures (SOPs).
+* **GraphRAG Node (`NetworkX`):** Traverses cross-functional entities (Assets, Fault Codes, Components, Suppliers) to map non-obvious failure dependencies.
+* **Deterministic Reference Mapping:** Cross-references hard failure thresholds and structured error logs dynamically extracted from tabular operational data.
+* **Infrastructure Blueprint:** Pre-configured with an **AWS SAM (Serverless Application Model)** template for scalable cloud deployment using AWS Lambda and Amazon S3.
+
+
+## Tech Stack
+
+* **Language & Automation:** Python 3.10+, Standard Library
+* **Orchestration & Graph Logic:** NetworkX (Knowledge Graph Traversal)
+* **Mathematical Operations:** NumPy, Pandas, Scikit-learn (TF-IDF Vector Space Analysis)
+* **Frontend UI:** Streamlit
+* **Cloud & Infrastructure:** AWS SAM, AWS Lambda, Amazon S3, CloudWatch
+
 ## AWS Deployment Design
 
 AWS starter files are available under:
@@ -99,16 +117,6 @@ Vector store + Graph store + Rules store
 API Lambda / FastAPI service
 ```
 
-Production upgrade options:
-
-```text
-Vector store: Amazon OpenSearch Serverless / Aurora PostgreSQL pgvector / Pinecone
-Graph DB: Neo4j Aura / Amazon Neptune / self-hosted Neo4j
-Operational DB: Amazon RDS PostgreSQL
-LLM: Amazon Bedrock
-Object storage: Amazon S3
-Workflow: AWS Step Functions
-```
 
 ## Repository Structure
 
@@ -124,5 +132,3 @@ manufacturing-failure-graphrag-aws/
 ├── requirements.txt
 └── README.md
 ```
-
-This project uses synthetic dummy data only. It is safe to push to GitHub.
